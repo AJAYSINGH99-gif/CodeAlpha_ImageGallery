@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Image Gallery</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h1>Image Gallery</h1>
+
+    <div class="gallery">
+      <img src="image1.jpg" onclick="openBox(this)" />
+      <img src="image2.jpg" onclick="openBox(this)" />
+      <img src="image3.jpg" onclick="openBox(this)" />
+      <img src="image4.jpg" onclick="openBox(this)" />
+      <img src="image5.jpg" onclick="openBox(this)" />
+      <img src="image6.jpg" onclick="openBox(this)" />
+      <img src="image7.jpg" onclick="openBox(this)" />
+      <img src="image8.jpg" onclick="openBox(this)" />
+      <img src="image9.jpg" onclick="openBox(this)" />
+      <img src="image10.jpg" onclick="openBox(this)" />
+      <img src="image11.jpg" onclick="openBox(this)" />
+      <img src="image12.jpg" onclick="openBox(this)" />
+    </div>
+
+    <div id="lightbox" class="lightbox">
+      <span class="close" onclick="closeBox()">&times;</span>
+      <button class="nav-btn prev-btn" onclick="prevImage()">&#8249;</button>
+      <img id="lightboxImg" />
+      <button class="nav-btn next-btn" onclick="nextImage()">&#8250;</button>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
